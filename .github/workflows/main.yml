@@ -1,0 +1,12 @@
+name: IITM Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 24f2004110@ds.study.iitm.ac.in
+        run: echo "Hello, world!"
